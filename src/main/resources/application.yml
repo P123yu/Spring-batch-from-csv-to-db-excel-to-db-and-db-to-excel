@@ -1,19 +1,43 @@
+#spring:
+#  batch:
+#    job:
+#      enabled: false
+#    jdbc:
+#      initialize-schema: always
+#  application:
+#    name: spring.batch.demo
+#  datasource:
+#    url: jdbc:postgresql://localhost:5432/spring_batch
+#    username: postgres
+#    password: postgres
+#    driver-class-name: org.postgresql.Driver
+#  jpa:
+#    hibernate:
+#      ddl-auto: create-drop
+#    properties:
+#      hibernate:
+#        format-sql: true
+#      show-sql: true
+#      database: postgresql
+#      database-platform: org.hibernate.dialect.PostgreSQLDialect
+
+
 spring:
   batch:
     job:
-      enabled: false
+      enabled: false # Prevents job from running automatically on startup (Good for API triggers)
     jdbc:
-      initialize-schema: always
+      initialize-schema: always # Forces creation of BATCH_ tables
   application:
     name: spring.batch.demo
   datasource:
-    url: jdbc:postgresql://localhost:5432/springsecurity
-    username:
-    password:
+    url: jdbc:postgresql://localhost:5432/spring_batch
+    username: postgres
+    password: postgres
     driver-class-name: org.postgresql.Driver
   jpa:
     hibernate:
-      ddl-auto: create-drop
+      ddl-auto: update # <--- CHANGED from create-drop to update
     properties:
       hibernate:
         format-sql: true

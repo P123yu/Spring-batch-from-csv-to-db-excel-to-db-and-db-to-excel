@@ -45,6 +45,21 @@
 			<artifactId>spring-boot-starter-test</artifactId>
 			<scope>test</scope>
 		</dependency>
+
+		<!-- Spring Batch Excel Extension -->
+		<dependency>
+			<groupId>org.springframework.batch.extensions</groupId>
+			<artifactId>spring-batch-excel</artifactId>
+			<version>0.1.1</version> <!-- or latest available version -->
+		</dependency>
+
+		<!-- Apache POI for reading .xlsx files -->
+		<dependency>
+			<groupId>org.apache.poi</groupId>
+			<artifactId>poi-ooxml</artifactId>
+			<version>5.2.3</version> <!-- ensure compatibility with your java version -->
+		</dependency>
+
 		<dependency>
 			<groupId>org.springframework.batch</groupId>
 			<artifactId>spring-batch-test</artifactId>
